@@ -12,7 +12,7 @@
 
 - 💬 Ask me about **artificial intelligence, neural networks, and NLP**
 
-- 📫 How to reach me **yousef80991@gmail.com**
+- 📫 How to reach me **yousef90991@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
