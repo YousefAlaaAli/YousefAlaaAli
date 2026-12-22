@@ -1,6 +1,6 @@
 # Hi, I'm Yousef Alaa 👋
 
-**`Machine Learning Engineer`** based in Banha, Egypt
+**`Machine Learning Engineer`**
 
 I build machine learning and deep learning projects in computer vision and NLP. Right now I'm focusing on LLM applications: evaluation, RAG, and AI agents.
 
