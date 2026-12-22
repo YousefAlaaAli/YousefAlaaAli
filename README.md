@@ -7,7 +7,6 @@ I build machine learning and deep learning projects in computer vision and NLP. 
 ## 🔭 What I'm working on
 
 - **Now:** an LLM evaluation project that compares prompts and tests an LLM judge against my own human labels
-- **Next:** a RAG system with evaluation, then a tool-using AI agent
 
 ## 🚀 Featured projects
 
