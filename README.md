@@ -1,34 +1,37 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:112d4e,100:1f6feb&height=210&section=header&text=Yousef%20Alaa&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20LLMs%20%26%20Computer%20Vision&descAlignY=60&descSize=18&animation=fadeIn" alt="Header Banner" />
+  <img src="./header.svg" width="100%" alt="Yousef Alaa" />
 </p>
 
 <!-- TYPING INTRO -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Building+End-to-End+ML+%26+DL+Systems;LLM+Evaluation+%7C+RAG+%7C+Autonomous+Agents;Computer+Vision+%7C+NLP+%7C+Federated+Learning" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1000&color=58A6FF&center=true&vCenter=true&width=680&lines=ML+Engineer+Graduate+%7C+Open+to+Work;Building+End-to-End+ML+%26+DL+Systems;LLM+Evaluation+%7C+RAG+%7C+Autonomous+Agents;Computer+Vision+%7C+NLP+%7C+Federated+Learning" alt="Typing SVG" />
 </p>
 
-<!-- QUICK CONNECT & BADGES -->
+<!-- AVAILABILITY BADGE -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/yousefalaa-ai">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yousef90991@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <img src="https://img.shields.io/badge/Open%20to%20Work-Full--time%20%7C%20Internships%20%7C%20Freelance%20%7C%20Remote-238636?style=for-the-badge" alt="Open to Work" />
+</p>
+
+<!-- QUICK CONNECT & PROFILE BADGES -->
+<p align="center">
+  <a href="https://www.linkedin.com/in/yousefalaa-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/yousefalaaali"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="mailto:yousef90991@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://img.shields.io/github/followers/YousefAlaaAli?label=Followers&style=for-the-badge&color=1f6feb&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=YousefAlaaAli&label=Profile+Views&color=238636&style=for-the-badge" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=YousefAlaaAli&label=Views&color=161b22&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
 
 ## About Me
 
-I'm a **Machine Learning Engineer** focused on taking AI systems from idea to reliable, end-to-end execution across **Computer Vision** and **Language**.
+I'm a **Machine Learning Engineer graduate** focused on designing end-to-end **ML/DL systems** across **Computer Vision** and **Language**.
 
-* **What I build:** Practical ML/DL pipelines designed to solve real-world problems in security, healthcare, and verification.
-* **Current obsession:** Building robust **LLM evaluation harnesses**, **RAG** workflows, and **autonomous agents**—because a model is only as good as how well you can measure and trust it.
-* **Now building:** An LLM evaluation project that compares prompt strategies and benchmarks an **LLM-as-a-Judge** against my own human-labeled dataset.
+* **What I build:** Practical, end-to-end pipelines in security, healthcare, and biometric verification.
+* **Current focus:** Centering my work around **LLM evaluation harnesses**, **retrieval-augmented generation (RAG)**, and **autonomous agents**.
+* **Now working on:** An LLM evaluation project that compares prompt strategies and tests an **LLM-as-a-Judge** against my own human-labeled dataset.
+* **Availability:** Open to **Full-time**, **Internships**, and **Freelance / Remote** opportunities.
 
 <br/>
 
@@ -39,37 +42,37 @@ I'm a **Machine Learning Engineer** focused on taking AI systems from idea to re
     <td width="50%" valign="top">
       <h3>&#x1F6E1;&#xFE0F; <a href="https://github.com/YousefAlaaAli/Vigilance">Vigilance</a></h3>
       <p><b>Federated Intrusion Detection for IoT Security</b><br/>
-      Privacy-preserving intrusion detection system built with federated learning to secure distributed IoT environments without centralizing raw data.</p>
+      Federated learning-based intrusion detection system built to protect distributed IoT environments while keeping raw data decentralized.</p>
       <p><code>PyTorch</code> <code>TensorFlow</code> <code>Federated Learning</code></p>
     </td>
     <td width="50%" valign="top">
       <h3>&#x270D;&#xFE0F; <a href="https://github.com/YousefAlaaAli/SigSure">SigSure</a></h3>
       <p><b>Deep Learning Signature Verification</b><br/>
-      Metric-learning verification pipeline powered by a <b>Triplet Network</b> architecture to distinguish genuine signatures from forgeries.</p>
-      <p><code>PyTorch</code> <code>Computer Vision</code> <code>Triplet Loss</code></p>
+      Signature verification pipeline powered by a <b>Triplet Network</b> architecture to distinguish genuine signatures from forgeries.</p>
+      <p><code>PyTorch</code> <code>Computer Vision</code> <code>Triplet Network</code></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3>&#x1FA7A; <a href="https://github.com/YousefAlaaAli/DoctorAI">DoctorAI</a></h3>
-      <p><b>Medical Image Analysis &amp; AI Assistant</b><br/>
-      Multi-model system combining deep learning-based medical image diagnostics with an integrated conversational AI medical chatbot.</p>
+      <p><b>Multi-Model Medical Image Analysis &amp; AI Chatbot</b><br/>
+      Multi-model medical imaging diagnostics system paired with an integrated conversational AI medical chatbot.</p>
       <p><code>Deep Learning</code> <code>Computer Vision</code> <code>NLP</code></p>
     </td>
     <td width="50%" valign="top">
-      <h3>&#x1F9EA; LLM Evaluation Harness <sub><i>(In Progress)</i></sub></h3>
-      <p><b>Prompt Benchmarking &amp; Judge Alignment</b><br/>
-      Systematic evaluation workflow comparing prompt variations and testing how closely an <b>LLM judge</b> aligns with human ground-truth labels.</p>
-      <p><code>LLM Evaluation</code> <code>Prompt Engineering</code> <code>Human-in-the-Loop</code></p>
+      <h3>&#x1F9EA; LLM Evaluation Project <sub><i>(In Progress)</i></sub></h3>
+      <p><b>Prompt Comparison &amp; LLM-Judge Benchmarking</b><br/>
+      Evaluation workflow comparing prompt variations and testing an <b>LLM judge</b> against my own human ground-truth labels.</p>
+      <p><code>LLM Evaluation</code> <code>Human Labels</code> <code>AI Agents</code></p>
     </td>
   </tr>
 </table>
 
 <br/>
 
-## Tech Stack &amp; Focus Areas
+## Tech Stack & Focus Areas
 
-<p><b>Languages &amp; ML Frameworks</b></p>
+<p><b>Languages &amp; ML / DL Frameworks</b></p>
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch" />
@@ -80,14 +83,27 @@ I'm a **Machine Learning Engineer** focused on taking AI systems from idea to re
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
 </p>
 
-<p><b>Core Domains</b></p>
+<p><b>GenAI &amp; Model Ecosystem</b></p>
+<p>
+  <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face" />
+</p>
+
+<p><b>Tools &amp; Environments</b></p>
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white" alt="Google Colab" />
+</p>
+
+<p><b>Focus Areas</b></p>
 <p>
   <img src="https://img.shields.io/badge/Computer%20Vision-1f6feb?style=flat-square" alt="Computer Vision" />
   <img src="https://img.shields.io/badge/NLP-1f6feb?style=flat-square" alt="NLP" />
   <img src="https://img.shields.io/badge/Federated%20Learning-1f6feb?style=flat-square" alt="Federated Learning" />
 </p>
 
-<p><b>Currently Exploring</b></p>
+<p><b>Currently Learning</b></p>
 <p>
   <img src="https://img.shields.io/badge/LLM%20Evaluation-238636?style=flat-square" alt="LLM Evaluation" />
   <img src="https://img.shields.io/badge/RAG-238636?style=flat-square" alt="RAG" />
@@ -112,18 +128,16 @@ I'm a **Machine Learning Engineer** focused on taking AI systems from idea to re
 ## Let's Connect
 
 <p align="center">
-  Open to ML engineering collaborations, research discussions, and interesting problems in Vision &amp; LLMs.
+  Open to <b>Full-time</b> roles, <b>Internships</b>, and <b>Freelance / Remote</b> projects in Machine Learning, Computer Vision, and LLMs.
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yousefalaa-ai">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:yousef90991@gmail.com">
-    <img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
+  <a href="https://www.linkedin.com/in/yousefalaa-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/yousefalaaali"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="mailto:yousef90991@gmail.com"><img src="https://img.shields.io/badge/Send%20an%20Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
+<!-- FOOTER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1f6feb,50:112d4e,100:0d1117&height=120&section=footer" alt="Footer Banner" />
+  <img src="./footer.svg" width="100%" alt="Footer Banner" />
 </p>
