@@ -18,8 +18,6 @@
   <a href="https://www.linkedin.com/in/yousefalaa-ai"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.kaggle.com/yousefalaaali"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
   <a href="mailto:yousef90991@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/github/followers/YousefAlaaAli?label=Followers&style=for-the-badge&color=1f6feb&logo=github&logoColor=white" alt="Followers" />
-  <img src="https://komarev.com/ghpvc/?username=YousefAlaaAli&label=Views&color=161b22&style=for-the-badge" alt="Profile Views" />
 </p>
 
 <br/>
