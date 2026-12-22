@@ -2,7 +2,7 @@
 
 **`Machine Learning Engineer`**
 
-I build machine learning and deep learning projects in computer vision and NLP. Right now I'm focusing on LLM applications: evaluation, RAG, and AI agents.
+Designing end-to-end ML/DL systems in vision and language, with current work centered on evaluation harnesses, retrieval-augmented generation, and autonomous agents.
 
 ## 🔭 What I'm working on
 
